@@ -1,0 +1,49 @@
+{
+  "name": "listing-reel",
+  "version": "1.0.0",
+  "description": "Claude Code skill that turns one listing link and one photo of the agent into a ~30-second vertical UGC walkthrough ad — the agent's real face walks the home room by room, talking to camera. Higgsfield composites + animates, ffmpeg stitches a tight always-talking cut. Built for real estate agents.",
+  "keywords": [
+    "claude-code",
+    "claude",
+    "skill",
+    "real-estate",
+    "zillow",
+    "ugc",
+    "ugc-ad",
+    "talking-head",
+    "avatar",
+    "property-video",
+    "listing-video",
+    "higgsfield",
+    "gemini-omni",
+    "ffmpeg",
+    "ai-video",
+    "real-estate-marketing"
+  ],
+  "homepage": "https://github.com/anirsuren/listing-reel#readme",
+  "bugs": {
+    "url": "https://github.com/anirsuren/listing-reel/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/anirsuren/listing-reel.git"
+  },
+  "license": "MIT",
+  "author": "Anir Suren",
+  "type": "commonjs",
+  "bin": {
+    "listing-reel": "bin/listing-reel.js"
+  },
+  "files": [
+    "bin/",
+    "skill/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=14"
+  },
+  "scripts": {
+    "test": "node bin/listing-reel.js --version && echo OK"
+  }
+}
